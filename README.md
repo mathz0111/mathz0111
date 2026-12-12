@@ -2,7 +2,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=38&duration=2200&pause=800&color=483D8B&center=true&vCenter=true&width=1100&lines=Matheus+Andrade)](https://github.com/mathz0111)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b224f,50:483d8b,100:6f63b5&height=220&section=footer&font=Fira%20Code&text=Dev%20Back-End%20J%C3%BAnior&fontSize=38&fontColor=EDE9FE&fontAlignY=60&animation=twinkling" alt="Dev Back-End Júnior" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b224f,50:483d8b,100:6f63b5&height=220&section=footer&font=Fira%20Code&text=Dev%20Back-End%20J%C3%BAnior&fontSize=32&fontColor=EDE9FE&fontAlignY=60&animation=twinkling" alt="Dev Back-End Júnior" />
 
 </div>
 
